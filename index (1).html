@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d0b">
+<title>HACKER X | Cyber Security Academy</title>
+<style>
+:root{--bg:#070b09;--panel:#101914;--line:#20372a;--green:#39ff88;--muted:#9bb4a4;--white:#effff4}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top right,#10251a 0,transparent 35%),var(--bg);color:var(--white);font:15px system-ui,Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#080d0bea;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:14px 5%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:22px;font-weight:900;letter-spacing:2px;color:var(--green)}.logo span{color:white}
+nav{display:flex;gap:8px;flex-wrap:wrap}button,.navbtn{border:1px solid var(--line);background:#122017;color:var(--white);padding:10px 13px;border-radius:9px;cursor:pointer;font-weight:650}button:hover,.navbtn:hover{border-color:var(--green);color:var(--green)}
+main{max-width:1050px;margin:auto;padding:28px 5% 60px}.hero{padding:34px 0 28px}.tag{color:var(--green);font-weight:800;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(34px,8vw,64px);line-height:1;margin:12px 0}.hero h1 em{font-style:normal;color:var(--green)}.hero p{color:var(--muted);max-width:650px;line-height:1.65}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.primary{background:var(--green);color:#07120b;border-color:var(--green)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0 30px}.card{background:linear-gradient(145deg,#111d16,#0c130f);border:1px solid var(--line);border-radius:14px;padding:18px}.card h3{margin:8px 0}.card p,.muted{color:var(--muted);line-height:1.55}.icon{font-size:25px}.section{margin-top:34px}.section h2{font-size:24px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}input,textarea{width:100%;background:#070d09;border:1px solid #31503b;color:white;border-radius:8px;padding:12px;margin:8px 0;font:inherit}label{display:block;color:var(--muted);margin-top:10px}.result{padding:12px;border-radius:8px;background:#07110b;border:1px solid var(--line);margin-top:10px;white-space:pre-wrap}.green{color:var(--green)}.lesson{border-bottom:1px solid var(--line);padding:12px 0}.lesson:last-child{border:0}.terminal{background:#020503;color:#a9ffbf;border:1px solid #244832;border-radius:10px;padding:14px;font-family:monospace;min-height:140px;white-space:pre-wrap}.terminal input{font-family:monospace}.small{font-size:12px;color:var(--muted)}footer{text-align:center;color:var(--muted);border-top:1px solid var(--line);padding:22px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="logo">HACKER <span>X</span></div><nav>
+<button class="navbtn" data-go="home">Home</button><button class="navbtn" data-go="academy">Academy</button><button class="navbtn" data-go="dashboard">Dashboard</button>
+</nav></header>
+<main>
+<section id="home">
+<div class="hero"><div class="tag">LEARN • PROTECT • BUILD</div><h1>WELCOME TO<br><em>HACKER X</em></h1>
+<p>Cyber security सीखें, अपनी डिजिटल सुरक्षा बेहतर बनाएँ और सुरक्षित लैब में अभ्यास करें। यह प्लेटफॉर्म शुरुआती विद्यार्थियों के लिए बनाया गया है।</p>
+<div class="actions"><button class="primary" data-go="academy">Start Learning</button><button data-go="dashboard">Open Security Dashboard</button></div></div>
+<div class="grid">
+<div class="card"><div class="icon">⌘</div><h3>Ethical Hacking Academy</h3><p>Networking, Linux, web security और सुरक्षित अभ्यास की शुरुआती पढ़ाई।</p></div>
+<div class="card"><div class="icon">◈</div><h3>Security Dashboard</h3><p>Password strength और अपनी डिजिटल सुरक्षा की जाँच के लिए स्थानीय टूल।</p></div>
+<div class="card"><div class="icon">▣</div><h3>Practice Terminal</h3><p>कमांड लाइन का सुरक्षित simulator — कोई असली सिस्टम कमांड नहीं चलती।</p></div>
+</div>
+</section>
+<section id="academy" class="section" hidden>
+<div class="tag">LEARNING CENTER</div><h2>Ethical Hacking Academy</h2><p class="muted">एक-एक विषय पढ़ें। अभ्यास केवल अपने डिवाइस या अनुमति वाले लैब में करें।</p>
+<div class="panel">
+<div class="lesson"><b class="green">01 · Cyber Security Basics</b><p class="muted">CIA Triad: Confidentiality, Integrity और Availability. मजबूत पासवर्ड, MFA और अपडेट क्यों जरूरी हैं।</p></div>
+<div class="lesson"><b class="green">02 · Networking Basics</b><p class="muted">IP address, DNS, HTTP/HTTPS, router और ports का परिचय।</p></div>
+<div class="lesson"><b class="green">03 · Linux Fundamentals</b><p class="muted">फाइल, directory, permissions और command-line की बुनियादी समझ।</p></div>
+<div class="lesson"><b class="green">04 · Web Security</b><p class="muted">HTTPS, input validation, authentication और OWASP के सामान्य सुरक्षा सिद्धांत।</p></div>
+<div class="lesson"><b class="green">05 · Safe Practice Lab</b><p class="muted">केवल intentionally vulnerable training labs और अपने बनाए demo projects में अभ्यास करें।</p></div>
+</div>
+<div class="panel"><h3>Practice Terminal (Simulator)</h3><p class="small">यह नकली terminal है; यह आपके फोन या नेटवर्क पर कोई command नहीं चलाता।</p>
+<div id="termout" class="terminal">HACKER X TRAINING TERMINAL
+Type: help</div><input id="termcmd" placeholder="help लिखें और Enter दबाएँ" autocomplete="off"></div>
+</section>
+<section id="dashboard" class="section" hidden>
+<div class="tag">PERSONAL SECURITY</div><h2>Cyber Security Dashboard</h2><p class="muted">ये शुरुआती self-check tools हैं, professional security audit या live website scan नहीं।</p>
+<div class="grid">
+<div class="card"><h3>Password Strength Check</h3><p class="small">अपना असली password यहाँ न डालें। उदाहरण के लिए कोई dummy password इस्तेमाल करें।</p><input id="pw" type="password" placeholder="Dummy password लिखें"><button id="checkpw" class="primary">Check Strength</button><div id="pwresult" class="result" aria-live="polite">Result यहाँ दिखेगा।</div></div>
+<div class="card"><h3>Website Safety Checklist</h3><p class="small">अपनी वेबसाइट के लिए ये बुनियादी बातें जाँचें।</p><label><input type="checkbox" class="safecheck"> HTTPS चालू है</label><label><input type="checkbox" class="safecheck"> Admin पर मजबूत पासवर्ड और MFA है</label><label><input type="checkbox" class="safecheck"> Software और plugins अपडेट हैं</label><label><input type="checkbox" class="safecheck"> नियमित backup मौजूद है</label><label><input type="checkbox" class="safecheck"> User input validate किया जाता है</label><div id="checkresult" class="result">0 / 5 पूरे</div></div>
+</div>
+<div class="panel"><h3>Security Tips</h3><ul class="muted"><li>हर account के लिए अलग password रखें।</li><li>जहाँ उपलब्ध हो multi-factor authentication चालू करें।</li><li>अनजान links और attachments से सावधान रहें।</li><li>अपने apps और operating system अपडेट रखें।</li><li>किसी भी security test से पहले स्पष्ट अनुमति लें।</li></ul></div>
+</section>
+</main>
+<footer>HACKER X · Learn cybersecurity responsibly · © 2026</footer>
+<script>
+const sections=['home','academy','dashboard'];
+function show(id){sections.forEach(s=>document.getElementById(s).hidden=s!==id);window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));
+document.getElementById('checkpw').addEventListener('click',()=>{
+ const p=document.getElementById('pw').value;let score=0;
+ if(p.length>=12)score++;if(/[a-z]/.test(p)&&/[A-Z]/.test(p))score++;if(/[0-9]/.test(p))score++;if(/[^A-Za-z0-9]/.test(p))score++;
+ const labels=['कमजोर','ठीक-ठाक','अच्छा','मजबूत','बहुत मजबूत'];
+ document.getElementById('pwresult').textContent=p?`अनुमानित strength: ${labels[score]}\nयह जाँच केवल आपके डिवाइस पर होती है। Password कहीं भेजा नहीं जाता।`:'पहले dummy password लिखें।';
+});
+function updateChecks(){const n=[...document.querySelectorAll('.safecheck')].filter(x=>x.checked).length;document.getElementById('checkresult').textContent=`${n} / 5 पूरे`;}
+document.querySelectorAll('.safecheck').forEach(x=>x.addEventListener('change',updateChecks));
+const out=document.getElementById('termout'),cmd=document.getElementById('termcmd');
+cmd.addEventListener('keydown',e=>{if(e.key!=='Enter')return;const c=cmd.value.trim().toLowerCase();cmd.value='';let r='';
+if(c==='help')r='Available demo commands: help, about, whoami, date, clear';
+else if(c==='about')r='HACKER X training terminal — simulator only.';
+else if(c==='whoami')r='learner (demo user)';
+else if(c==='date')r=new Date().toLocaleString();
+else if(c==='clear'){out.textContent='HACKER X TRAINING TERMINAL';return;}
+else r='Unknown demo command. Type help.';
+out.textContent+='\\n> '+c+'\\n'+r;});
+</script>
+</body></html>
